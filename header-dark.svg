@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" width="900" height="150" font-family="Georgia, 'Times New Roman', serif">
+  <title>hi, im elliott.</title>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="1.1s" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.2 1" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" begin="0.2s" dur="1.1s" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.2 1" fill="freeze"/>
+    <text x="450" y="78" text-anchor="middle" font-size="40" fill="#e6edf3" letter-spacing="0.5">hi, im elliott.</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.7s" dur="1.1s" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.2 1" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" begin="0.7s" dur="1.1s" calcMode="spline" keyTimes="0;1" keySplines="0.2 0.7 0.2 1" fill="freeze"/>
+    <text x="450" y="114" text-anchor="middle" font-size="17" fill="#8b949e" font-style="italic" letter-spacing="0.4">robotics student at sdu · odense, denmark</text>
+  </g>
+</svg>
