@@ -1,0 +1,17 @@
+# The icon is found automatically from the name (via simpleicons.org).
+# If it picks the wrong icon or none, add the icon's slug after a colon:
+#   HTML : html5
+
+Python
+C++
+TypeScript
+JavaScript
+Sass
+HTML : html5
+React
+CSS
+Linux
+Blender
+Figma
+Sketch
+Git
