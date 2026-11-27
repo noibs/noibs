@@ -10,7 +10,6 @@ Sass
 HTML : html5
 React
 CSS
-Linux
 Blender
 Figma
 Sketch
