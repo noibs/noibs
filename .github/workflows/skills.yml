@@ -5,7 +5,7 @@ on:
     paths:
       - skills.txt
       - .github/scripts/build-skills.mjs
-  workflow_dispatch: # run it by hand from the Actions tab
+  workflow_dispatch: 
 
 permissions:
   contents: write
