@@ -22,9 +22,9 @@ most of them live right here, though the worst ones are safely set to private.
   <img height="22" alt="discord status" src="https://api.statusbadges.me/badge/status/338232948237139981?simple=true&label=right%20now%20i%27m&style=flat-square&labelColor=%230d1117&color=%2321262d" /></picture>
 <!-- activity status -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://api.statusbadges.me/badge/playing/338232948237139981?label=busy%20with&fallback=nothing%20rn&hideLogo=true&style=flat-square&labelColor=%230d1117&color=%2321262d" />
-  <source media="(prefers-color-scheme: light)" srcset="https://api.statusbadges.me/badge/playing/338232948237139981?label=busy%20with&fallback=nothing%20rn&hideLogo=true&style=flat-square&labelColor=%23ffffff&color=%23eaeef2" />
-  <img height="22" alt="current activity" src="https://api.statusbadges.me/badge/playing/338232948237139981?label=busy%20with&fallback=nothing%20rn&hideLogo=true&style=flat-square&labelColor=%230d1117&color=%2321262d" /></picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.statusbadges.me/badge/playing/338232948237139981?label=busy%20with&fallback=nothing&hideLogo=true&style=flat-square&labelColor=%230d1117&color=%2321262d" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.statusbadges.me/badge/playing/338232948237139981?label=busy%20with&fallback=nothing&hideLogo=true&style=flat-square&labelColor=%23ffffff&color=%23eaeef2" />
+  <img height="22" alt="current activity" src="https://api.statusbadges.me/badge/playing/338232948237139981?label=busy%20with&fallback=nothing&hideLogo=true&style=flat-square&labelColor=%230d1117&color=%2321262d" /></picture>
 <!-- music status -->
 <a href="https://api.statusbadges.me/openspotify/338232948237139981"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.statusbadges.me/badge/spotify/338232948237139981?label=listening%20to&fallback=silence&hideLogo=true&style=flat-square&labelColor=%230d1117&color=%2321262d" />
